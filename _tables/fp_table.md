@@ -3,15 +3,15 @@ cols: ["Checkpoints", "Dates"]
 contents: [
   {
     "Checkpoints" : [Project Proposal Meetings],
-    "Dates" : ["TBD"]
+    "Dates" : ["11/10 & 11/12"]
    },
    {
     "Checkpoints" : [Project Presentations],
-    "Dates" : ["TBD"]
+    "Dates" : ["12/18"]
    },
    {
     "Checkpoints" : ["Project Powerpoint, Paper, and Code"],
-    "Dates" : ["TBD"]
+    "Dates" : ["12/18"]
    },
   ]
 ---
