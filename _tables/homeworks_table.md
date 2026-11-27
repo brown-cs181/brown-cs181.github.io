@@ -31,12 +31,12 @@ contents: [
    {
     "Homework" : ["Homework 4: Suffix Trees and Phylogeny" : "/assignments/CS1810_HW4_2026.pdf"],
     "Out" : ["11/16/26"],
-    "In" : ["11/27/26"]
+    "In" : ["12/04/26"]
    },
    {
     "Homework" : ["Homework 5: Hidden Markov Models"],
-    "Out" : ["12/01/26"],
-    "In" : ["12/11/26"]
+    "Out" : ["12/03/26"],
+    "In" : ["TBD"]
    },
   ]
 ---

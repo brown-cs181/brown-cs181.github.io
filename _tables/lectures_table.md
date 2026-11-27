@@ -149,7 +149,7 @@ contents: [
     "Extra Material" : [
       {"Johnny's Notes":"/lectures/2026_student_notes/johnny2.pdf"},
       {"Garv's Notes":"/lectures/2026_student_notes/garv2.pdf"},
-      {"Anthony's Notes":"/lectures/2026_student_notes/anthony2.pdf"},
+      {"Anthony's Notes":"/lectures/2026_student_notes/anthony.pdf"},
       {"Grace's Notes Part 1":"/lectures/2026_student_notes/grace_part1.jpg"},
       {"Grace's Notes Part 2":"/lectures/2026_student_notes/grace_part2.jpg"},
       {"KMP slides":"/lectures/KMPAlgorithm.pdf"},{"Failure Function slides":"/lectures/FailureFunctionAlgorithm.pdf"}
@@ -174,7 +174,38 @@ contents: [
     "Extra Material" : [
       {"Mimi's Notes":"/lectures/2026_student_notes/mimi2.pdf"},
       {"Daniels's Notes":"/lectures/2026_student_notes/daniel2.pdf"},
-      {"Zach's Notes":"/lectures/2026_student_notes/zach2.pdf"}
+      {"Zach's Notes":"/lectures/2026_student_notes/zach2.pdf"},
+      {"Anthony's Notes":"/lectures/2026_student_notes/anthony2.pdf"}
+    ]
+  },
+  {
+    "Date" : ["11/17/26"],
+    "Topic" : ["Suffix Trees, Burrows-Wheeler Transform"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=7e691dee-dc94-4fb3-a0a2-b4bf014514a2"}],
+    "Extra Material" : [
+      {"Electra's Notes":"/lectures/2026_student_notes/electra.pdf"},
+      {"Kyle's Notes":"/lectures/2026_student_notes/kyle.pdf"},
+      {"Akshay's Notes":"/lectures/2026_student_notes/akshay.pdf"},
+      {"Alexander K's Notes":"/lectures/2026_student_notes/alexanderk.pdf"}
+    ]
+  },
+  {
+    "Date" : ["11/19/26"],
+    "Topic" : ["Burrows-Wheeler Transform and UPGMA"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=92d701a2-fc52-4f27-a901-b4bf014514c4"}],
+    "Extra Material" : [
+      {"Josh's Notes":"/lectures/2026_student_notes/joshua.pdf"},
+      {"Kyle's Notes":"/lectures/2026_student_notes/kyle2.pdf"},
+      {"Burrows-Wheeler slides":"/lectures/BW_Results_Algorithm.pptx"}
+    ]
+  },
+  {
+    "Date" : ["11/24/26"],
+    "Topic" : ["Clustering and the UPGMA Algorithm"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=adf5468f-c63d-4b56-8d29-b4bf014514e7"}],
+    "Extra Material" : [
+      {"Junbong's Notes":"/lectures/2026_student_notes/junbong.pdf"},
+      {"Phylogeny Slides":"/lectures/Phylogeny.pdf"}
     ]
   }
 ]

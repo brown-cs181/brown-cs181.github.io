@@ -22,7 +22,7 @@ contents: [
    {
    "Project" : ["Project 3: Phylogeny" : "assignments/CS1810_PR3_2026.pdf"],
     "Out" : ["11/16/26"],
-    "In" : ["11/30/26"],
+    "In" : ["12/07/26"],
     "Support Files" : [
       {"Basic UPGMA" : "/resources/UPGMA.pptx"}, 
       {"Priority Queue UPGMA" : "/resources/UPGMA_PQ.pptx"}
@@ -30,8 +30,8 @@ contents: [
    },
    {
    "Project" : ["Project 4: Hidden Markov Models"],
-    "Out" : ["12/01/26"],
-    "In" : ["12/14/26"],
+    "Out" : ["12/03/26"],
+    "In" : ["TBD"],
     "Support Files" : []
    }
    # {
