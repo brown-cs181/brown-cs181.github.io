@@ -34,9 +34,9 @@ contents: [
     "In" : ["12/04/26"]
    },
    {
-    "Homework" : ["Homework 5: Hidden Markov Models"],
+    "Homework" : ["Homework 5: Hidden Markov Models" : "/assignments/CS1810_HW5_2026.pdf"],
     "Out" : ["12/03/26"],
-    "In" : ["TBD"]
+    "In" : ["12/14/26"]
    },
   ]
 ---

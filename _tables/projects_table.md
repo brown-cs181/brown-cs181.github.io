@@ -29,9 +29,9 @@ contents: [
       ] # {"files" : "/assignments/zipped_files/pr3_phylogeny.zip"}, {"Basic UPGMA" : "/resources/UPGMA.pptx"}, {"Priority Queue UPGMA" : "/resources/UPGMA_PQ.pptx"}
    },
    {
-   "Project" : ["Project 4: Hidden Markov Models"],
+   "Project" : ["Project 4: Hidden Markov Models" : "assignments/CS1810_PR4_2026.pdf"],
     "Out" : ["12/03/26"],
-    "In" : ["TBD"],
+    "In" : ["12/04/26"],
     "Support Files" : []
    }
    # {

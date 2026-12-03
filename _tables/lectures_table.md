@@ -205,7 +205,20 @@ contents: [
     "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=adf5468f-c63d-4b56-8d29-b4bf014514e7"}],
     "Extra Material" : [
       {"Junbong's Notes":"/lectures/2026_student_notes/junbong.pdf"},
+      {"Sophia's Notes":"/lectures/2026_student_notes/sophia.pdf"},
       {"Phylogeny Slides":"/lectures/Phylogeny.pdf"}
+    ]
+  },
+  {
+    "Date" : ["12/01/26"],
+    "Topic" : ["Overview of Phylogenetic Tree Algorithms"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=fcc42d6f-7ba1-4e6c-9263-b4bf01451525"}],
+    "Extra Material" : [
+      {"Max's Notes":"/lectures/2026_student_notes/max.pdf"},
+      {"Dawson's Notes":"/lectures/2026_student_notes/dawson2.pdf"},
+      {"Junbong's Notes":"/lectures/2026_student_notes/junbong2.pdf"},
+      {"Genevieve's Notes":"/lectures/2026_student_notes/genevieve2.pdf"},
+      {"John's Notes":"/lectures/2026_student_notes/john.pdf"}
     ]
   }
 ]
