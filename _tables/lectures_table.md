@@ -57,6 +57,8 @@ contents: [
     "Topic" : ["Affine Gap Alignment"],
     "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=2efd42f2-d35e-4534-b173-b4bf014512cb"}],
     "Extra Material" : [
+      {"Nihil's Notes":"/lectures/nihil2.pdf"},
+      {"Julia's Notes":"/lectures/julia2.pdf"},
       {"More Notes":"/lectures/affine_notes.pdf"},
       {"Affine Gap Alignment Perfect Powerpoint" : "/lectures/AffineGapAlignment.pdf"}
     ]
@@ -206,6 +208,7 @@ contents: [
     "Extra Material" : [
       {"Junbong's Notes":"/lectures/2026_student_notes/junbong.pdf"},
       {"Sophia's Notes":"/lectures/2026_student_notes/sophia.pdf"},
+      {"Akshay's Notes":"/lectures/2026_student_notes/akshay2.pdf"},
       {"Phylogeny Slides":"/lectures/Phylogeny.pdf"}
     ]
   },
@@ -218,7 +221,38 @@ contents: [
       {"Dawson's Notes":"/lectures/2026_student_notes/dawson2.pdf"},
       {"Junbong's Notes":"/lectures/2026_student_notes/junbong2.pdf"},
       {"Genevieve's Notes":"/lectures/2026_student_notes/genevieve2.pdf"},
-      {"John's Notes":"/lectures/2026_student_notes/john.pdf"}
+      {"John's Notes":"/lectures/2026_student_notes/john.pdf"},
+      {"Emily's Notes":"/lectures/2026_student_notes/emily2.pdf"},
+    ]
+  },
+  {
+    "Date" : ["12/03/26"],
+    "Topic" : ["Intro to HMMs"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=6b88e6de-9a15-48dc-a300-b4bf01451551"}],
+    "Extra Material" : [
+      {"Madeline's Notes":"/lectures/2026_student_notes/madeline.pdf"},
+      {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon.pdf"},
+      {"Josh's Notes":"/lectures/2026_student_notes/joshua2.pdf"},
+    ]
+  },
+  {
+    "Date" : ["12/07/26"],
+    "Topic" : ["HMM algorithms"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e82332be-5d6c-42ac-b7ec-b51a0038fec1"}],
+    "Extra Material" : [
+      {"HMMs and Markov Chains Presentation":"/lectures/2026_student_notes/HMM_markov.pdf"},
+      {"HMM 3 Problems Powerpoint":"/lectures/2026_student_notes/HMM_3_problems.pdf"},
+      {"Sorin's Notes":"/lectures/2026_student_notes/sorin.pdf"},
+      {"HMM Textbook Reading":"/lectures/2026_student_notes/HMM_textbook.pdf"}
+    ]
+  },
+  {
+    "Date" : ["12/08/26"],
+    "Topic" : ["Intro to Genome Assembly"],
+    "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=43acb16b-95c3-4455-980d-b4bf01451571"}],
+    "Extra Material" : [
+      {"Madeline's Notes":"/lectures/2026_student_notes/madeline2.pdf"},
+      {"Sophia's Notes":"/lectures/2026_student_notes/sophia2.pdf"},
     ]
   }
 ]
