@@ -233,6 +233,7 @@ contents: [
       {"Madeline's Notes":"/lectures/2026_student_notes/madeline.pdf"},
       {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon.pdf"},
       {"Josh's Notes":"/lectures/2026_student_notes/joshua2.pdf"},
+      {"Grace's Notes":"/lectures/2026_student_notes/grace.pdf"}
     ]
   },
   {
