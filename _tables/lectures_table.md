@@ -254,7 +254,8 @@ contents: [
     "Extra Material" : [
       {"Madeline's Notes":"/lectures/2026_student_notes/madeline2.pdf"},
       {"Sophia's Notes":"/lectures/2026_student_notes/sophia2.pdf"},
-      {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon2.pdf"}
+      {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon2.pdf"},
+      {"John's Notes":"/lectures/2026_student_notes/john2.pdf"}
     ]
   }
 ]
