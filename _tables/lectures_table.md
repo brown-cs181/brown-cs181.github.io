@@ -115,7 +115,7 @@ contents: [
       {"Isaac's Notes":"/lectures/2026_student_notes/isaac.pdf"},
       {"Ayse's Notes":"/lectures/2026_student_notes/ayse2.pdf"},
       {"Gillian's Notes":"/lectures/2026_student_notes/gillian.pdf"},
-      {"Jimmy's Notes":"/lectures/2026_student_notes/gillian.pdf"},
+      {"Jimmy's Notes":"/lectures/2026_student_notes/jimmy.pdf"},
       {"Brian's Notes":"/lectures/2026_student_notes/brian.pdf"}
     ]
   },
