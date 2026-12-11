@@ -49,7 +49,8 @@ contents: [
     "Topic" : ["Local Alignment"],
     "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=55b223c0-1c19-4f6b-877d-b4bf014512ad"}],
     "Extra Material" : [
-      {"Katie's Notes":"/lectures/2026_student_notes/katie2.pdf"}
+      {"Katie's Notes":"/lectures/2026_student_notes/katie2.pdf"},
+      {"Lavanya's Notes":"/lectures/2026_student_notes/lavanya.pdf"}
     ]
   },
   {
@@ -59,6 +60,7 @@ contents: [
     "Extra Material" : [
       {"Nihil's Notes":"/lectures/2026_student_notes/nihil2.pdf"},
       {"Julia's Notes":"/lectures/2026_student_notes/julia2.pdf"},
+      {"Lavanya's Notes":"/lectures/2026_student_notes/lavanya2.pdf"},
       {"More Notes":"/lectures/affine_notes.pdf"},
       {"Affine Gap Alignment Perfect Powerpoint" : "/lectures/AffineGapAlignment.pdf"}
     ]
@@ -223,6 +225,7 @@ contents: [
       {"Genevieve's Notes":"/lectures/2026_student_notes/genevieve2.pdf"},
       {"John's Notes":"/lectures/2026_student_notes/john.pdf"},
       {"Emily's Notes":"/lectures/2026_student_notes/emily2.pdf"},
+      {"Brian's Notes":"/lectures/2026_student_notes/brian2.pdf"},
     ]
   },
   {
@@ -233,7 +236,8 @@ contents: [
       {"Madeline's Notes":"/lectures/2026_student_notes/madeline.pdf"},
       {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon.pdf"},
       {"Josh's Notes":"/lectures/2026_student_notes/joshua2.pdf"},
-      {"Grace's Notes":"/lectures/2026_student_notes/grace.pdf"}
+      {"Grace's Notes":"/lectures/2026_student_notes/grace.pdf"},
+      {"Lior's Notes":"/lectures/2026_student_notes/lior.pdf"}
     ]
   },
   {
@@ -255,7 +259,8 @@ contents: [
       {"Madeline's Notes":"/lectures/2026_student_notes/madeline2.pdf"},
       {"Sophia's Notes":"/lectures/2026_student_notes/sophia2.pdf"},
       {"Bohoon's Notes":"/lectures/2026_student_notes/bohoon2.pdf"},
-      {"John's Notes":"/lectures/2026_student_notes/john2.pdf"}
+      {"John's Notes":"/lectures/2026_student_notes/john2.pdf"},
+      {"Lior's Notes":"/lectures/2026_student_notes/lior2.pdf"}
     ]
   }
 ]
