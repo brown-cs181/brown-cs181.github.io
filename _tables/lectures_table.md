@@ -246,7 +246,8 @@ contents: [
     "Video" : [{"video": "https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e82332be-5d6c-42ac-b7ec-b51a0038fec1"}],
     "Extra Material" : [
       {"HMMs and Markov Chains Presentation":"/lectures/2026_student_notes/HMM_markov.pdf"},
-      {"HMM 3 Problems Powerpoint":"/lectures/2026_student_notes/HMM_3_problems.pdf"},
+      {"HMM 3 Problems Powerpoint":"/lectures/2026_student_notes/HMM_3_problems.ppt"},
+      {"Alexander's Notes":"/lectures/2026_student_notes/alexanderc2.pdf"},
       {"Sorin's Notes":"/lectures/2026_student_notes/sorin.pdf"},
       {"HMM Textbook Reading":"/lectures/2026_student_notes/HMM_textbook.pdf"}
     ]
