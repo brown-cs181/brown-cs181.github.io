@@ -23,7 +23,7 @@ contents: [
   },
   {
     "Date" : ["9/17/26"],
-    "Topic" : ["Global Alignment + Scoring Schemes"],
+    "Topic" : ["Global Alignment + Scoring schemes"],
     "Video" : [{"video":"https://brown.hosted.panopto.com/Panopto/Pages/Viewer.aspx?id=e3e62078-3fc0-49e7-a5a3-b4bf0145126d"}],
     "Extra Material" : [
       {"Elise's Notes":"/lectures/2026_student_notes/elise2.pdf"},
